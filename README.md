@@ -1,0 +1,56 @@
+﻿# GST_Calculator
+
+A simple and responsive GST Calculator built using HTML, CSS, and JavaScript. This tool helps users quickly calculate GST amount, total price including GST, and original price before GST.
+
+## Features
+
+* Calculate GST amount instantly
+* Find total amount including GST
+* Calculate original amount before GST
+* User-friendly interface
+* Responsive design
+* Fast and lightweight
+
+## Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript
+
+## How to Use
+
+1. Enter the amount.
+2. Select or enter the GST percentage.
+3. Click the Calculate button.
+4. View:
+
+   * GST Amount
+   * Net Amount
+   * Total Amount
+
+## Project Structure
+
+GST_Calculator/
+
+├── index.html
+
+├── style.css
+
+├── script.js
+
+└── README.md
+
+## Future Improvements
+
+* Add GST slab suggestions
+* Dark mode support
+* Calculation history
+* PDF invoice generation
+
+## Author
+
+Yachna
+
+B.Tech CSE Student | Java | Python | Web Development
+
+GitHub: https://github.com/Yachna-CodeCraft
